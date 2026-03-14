@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flawless211Juba Salon</title>
+
+<style>
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background:#fffafc;
+  color:#444;
+}
+
+/* HEADER */
+header{
+  background:#ffe4ec;
+  padding:20px;
+  text-align:center;
+}
+header h1{
+  margin:0;
+  font-size:34px;
+  color:#c2185b;
+}
+header p{
+  margin:5px;
+}
+
+/* NAVIGATION */
+nav{
+  display:flex;
+  justify-content:center;
+  background:white;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+nav a{
+  padding:15px 20px;
+  text-decoration:none;
+  color:#555;
+  font-weight:500;
+}
+nav a:hover{
+  color:#c2185b;
+}
+
+/* HERO */
+.hero{
+  height:450px;
+  background:url("https://images.unsplash.com/photo-1595475884562-073c30d45670") center/cover;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+.hero h2{
+  font-size:46px;
+  margin:0;
+}
+.hero p{
+  font-size:20px;
+}
+.hero button{
+  background:#c2185b;
+  border:none;
+  padding:12px 25px;
+  color:white;
+  font-size:16px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* SECTION */
+section{
+  padding:60px 20px;
+  text-align:center;
+}
+h2{
+  color:#c2185b;
+  margin-bottom:30px;
+}
+
+/* SERVICES */
+.services{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:25px;
+}
+.card{
+  background:white;
+  padding:25px;
+  width:230px;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+.card h3{
+  color:#c2185b;
+  margin-bottom:10px;
+}
+
+/* GALLERY */
+.gallery{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+}
+.gallery img{
+  width:260px;
+  border-radius:10px;
+  transition: transform 0.3s;
+}
+.gallery img:hover{
+  transform: scale(1.05);
+}
+
+/* BOOKING */
+form{
+  max-width:400px;
+  margin:auto;
+}
+input, textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+button{
+  background:#c2185b;
+  color:white;
+  border:none;
+  padding:12px 25px;
+  cursor:pointer;
+  border-radius:5px;
+}
+button:hover{
+  background:#e91e63;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px;
+  border-radius:50%;
+  font-size:20px;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  background:#ffe4ec;
+  padding:25px;
+  text-align:center;
+  margin-top:40px;
+  font-size:14px;
+}
+footer p{
+  margin:5px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Flawless211Juba</h1>
+<p>Wedding • Hair • Makeup Salon – Mobil, Juba</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+<a href="#tech">Technologies</a>
+</nav>
+
+<div class="hero">
+<h2>Luxury Beauty Experience</h2>
+<p>Wedding Styling • Wig Installation • Professional Makeup</p>
+<button onclick="document.getElementById('booking').scrollIntoView()">
+Book Appointment
+</button>
+</div>
+
+<section>
+<h2>About Flawless211Juba</h2>
+<p>
+Flawless211Juba is a premium beauty salon located in Mobil area of Juba.
+We specialize in bridal beauty, professional makeup, wig installation, and elegant hair styling.
+Our mission is to make every woman feel confident, beautiful, and flawless.
+</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">
+<h3>Wedding Styling</h3>
+<p>Complete bridal beauty styling for your special day.</p>
+</div>
+<div class="card">
+<h3>Wig Installation</h3>
+<p>Professional wig fixing and styling.</p>
+</div>
+<div class="card">
+<h3>Hair Styling</h3>
+<p>Modern haircuts, styling, and hair treatments.</p>
+</div>
+<div class="card">
+<h3>Professional Makeup</h3>
+<p>Bridal, party, and photoshoot makeup.</p>
+</div>
+</div>
+</section>
+<section id="gallery">
+<h2>Our Wig & Hair Styles</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1595475884562-073c30d45670">
+<img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec">
+<img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9">
+<img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486">
+</div>
+</section>
+
+<section id="booking">
+<h2>Book Appointment</h2>
+<form onsubmit="book()">
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<textarea placeholder="Service you want"></textarea>
+<button type="submit">Book Now</button>
+</form>
+</section>
+
+<section id="contact">
+<h2>Visit Our Salon</h2>
+<p>📍 Mobil Area – Juba</p>
+<iframe
+src="https://maps.google.com/maps?q=juba&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="300">
+</iframe>
+</section>
+
+<section id="tech">
+<h2>Technologies Used</h2>
+<p>HTML • CSS • JavaScript</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/211000000000">💬</a>
+
+<footer>
+<p>© 2026 Flawless211Juba Salon</p>
+<p>Website developed by Benjamin Yuggu Martin Sule, Computer Science Undergraduate Student</p>
+</footer>
+
+<script>
+function book(){
+  alert("Thank you! Your appointment request has been received.");
+}
+</script>
+
+</body>
+</html>
